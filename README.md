@@ -2,7 +2,7 @@
 
 Create orders with line items, record full or partial payments against them, and track what is still owed — with an over-payment guard that holds under concurrent writes.
 
-**Live URL:** _to be filled in after deployment_
+**Live URL:** [View Live Website](https://order-settlement-one.vercel.app/)
 **Demo login:** `demo@example.com` / `demo12345` (created by `npm run seed`)
 
 ---
